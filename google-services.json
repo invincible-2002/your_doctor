@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "885296129106",
+    "project_id": "doctors-app-58354",
+    "storage_bucket": "doctors-app-58354.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:885296129106:android:fb8bbcf55dc8b9371aeb8b",
+        "android_client_info": {
+          "package_name": "com.nh.doctors_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3Zqtm4S_5Lfirgy3N_gVdqKkVIq810wA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:885296129106:android:30572020c9e850141aeb8b",
+        "android_client_info": {
+          "package_name": "com.nh.your_doctor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3Zqtm4S_5Lfirgy3N_gVdqKkVIq810wA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
